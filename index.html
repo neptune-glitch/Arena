@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f2eb">
+  <title>Little by Little — Practice &amp; Scratch</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="wordmark" href="#" aria-label="Little by Little home">
+      <span class="wordmark-flower" aria-hidden="true">✳</span>
+      <span>little by little</span>
+    </a>
+    <div class="streak" aria-label="Current daily streak">
+      <span class="streak-icon" aria-hidden="true">✦</span>
+      <span><strong id="streak-count">0</strong><small>day streak</small></span>
+    </div>
+  </header>
+
+  <main>
+    <section class="intro" aria-labelledby="page-title">
+      <p class="eyebrow">A LITTLE PRACTICE, A LITTLE MAGIC</p>
+      <h1 id="page-title">Show up for yourself.<br><em>See what appears.</em></h1>
+      <p class="intro-copy">Every practice makes room for a small surprise.<br class="desktop-break"> Make today count, one moment at a time.</p>
+    </section>
+
+    <section class="practice-card" aria-labelledby="practice-title">
+      <div class="section-heading">
+        <span class="step-number">01</span>
+        <div>
+          <h2 id="practice-title">What did you practise today?</h2>
+          <p>Big or small, it all belongs here.</p>
+        </div>
+      </div>
+      <form id="practice-form">
+        <label class="sr-only" for="practice-note">Describe what you practised</label>
+        <textarea id="practice-note" maxlength="240" rows="3" placeholder="I spent 20 minutes learning a new song..." required></textarea>
+        <div class="form-footer">
+          <span id="char-count">0 / 240</span>
+          <button class="primary-button" id="finish-button" type="submit">
+            <span>I finished my practice</span><span aria-hidden="true">↗</span>
+          </button>
+        </div>
+        <p class="form-hint" id="form-hint">Your note stays private, right here in this browser.</p>
+      </form>
+    </section>
+
+    <section class="reward-section" id="reward-section" aria-live="polite" hidden>
+      <div class="section-heading reward-heading">
+        <span class="step-number">02</span>
+        <div>
+          <h2 id="reward-title">A little surprise, just for you.</h2>
+          <p id="reward-subtitle">Scratch with your finger or mouse to uncover it.</p>
+        </div>
+      </div>
+      <div class="scratch-card" id="scratch-card">
+        <canvas class="scene-canvas" id="scene-canvas" aria-label="A hidden illustrated scene"></canvas>
+        <canvas class="scratch-canvas" id="scratch-canvas" aria-label="Scratch here to reveal your picture"></canvas>
+        <div class="scratch-caption" id="scratch-caption" aria-hidden="true">
+          <span>YOUR LITTLE MOMENT</span>
+          <strong>Scratch to reveal</strong>
+          <span class="scratch-sparkle">✧</span>
+        </div>
+        <div class="revealed-label" id="revealed-label" hidden>
+          <span>UNLOCKED FOR YOU</span>
+        </div>
+      </div>
+      <div class="reward-footnote" id="reward-footnote"><span aria-hidden="true">✦</span> Keep going — your next little moment is waiting.</div>
+    </section>
+
+    <section class="gallery-section" aria-labelledby="gallery-title">
+      <div class="gallery-heading">
+        <div class="section-heading">
+          <span class="step-number">03</span>
+          <div>
+            <h2 id="gallery-title">Your little collection</h2>
+            <p id="gallery-count">A growing shelf of moments you made.</p>
+          </div>
+        </div>
+        <span class="collection-count" id="collection-count">0</span>
+      </div>
+      <div class="gallery-grid" id="gallery-grid"></div>
+      <div class="empty-gallery" id="empty-gallery">
+        <span class="empty-flower" aria-hidden="true">✳</span>
+        <p>Your first picture is just one practice away.</p>
+      </div>
+    </section>
+
+    <p class="privacy-note"><span aria-hidden="true">♡</span> Your practice notes and pictures are saved only on this device.</p>
+  </main>
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>
