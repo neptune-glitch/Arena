@@ -20,6 +20,10 @@ python -m http.server 8000
 
 Open [http://localhost:8000](http://localhost:8000) in your browser. If Python is not installed, open `index.html` directly in a modern browser.
 
+## Deploy with GitHub Pages
+
+The `main` branch is configured to deploy automatically with GitHub Actions. In the repository's **Settings → Pages**, set **Build and deployment → Source** to **GitHub Actions**. Each push to `main` then publishes the app at [https://neptune-glitch.github.io/Arena/](https://neptune-glitch.github.io/Arena/).
+
 ## Files
 
 - `index.html` — page structure and accessible controls.
